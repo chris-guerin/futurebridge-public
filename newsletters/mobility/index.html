@@ -1,0 +1,391 @@
+<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mobility, this week · The River by Chris Guerin</title>
+<meta name="description" content="Software started to carry a price tag this week: one carmaker sold faster charging as an update, and fleet buyers asked for data connections before features.">
+<link rel="canonical" href="https://chris-guerin.github.io/futurebridge-public/newsletters/mobility/">
+<meta property="og:type" content="article"><meta property="og:site_name" content="FutureBridge">
+<meta property="og:title" content="Mobility, this week · The River by Chris Guerin"><meta property="og:description" content="Software started to carry a price tag this week: one carmaker sold faster charging as an update, and fleet buyers asked for data connections before features.">
+<meta property="og:url" content="https://chris-guerin.github.io/futurebridge-public/newsletters/mobility/"><meta property="og:image" content="https://chris-guerin.github.io/futurebridge-public/newsletters/og/mobility.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="627">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=DM+Sans:400,500,700&amp;display=swap">
+<style>:root{--ink:#0b0b0b;--paper:#fff;--coral:#FF5465;--mut:#5b5b5b;--line:#e6e6e6;--soft:#f6f6f6}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;font-size:clamp(16px,1.1vw + 12px,18px);line-height:1.6}
+a{color:var(--ink);text-decoration-color:var(--coral);text-decoration-thickness:2px;text-underline-offset:3px}
+a:hover{color:var(--coral)}
+.wrap{max-width:760px;margin:0 auto;padding:0 clamp(16px,4vw,28px)}
+.top{background:var(--ink);color:#fff}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding-top:14px;padding-bottom:14px;font-size:14px}
+.top a{color:#fff;text-decoration:none}
+.top a:hover{color:var(--coral)}
+.brand{font-weight:700;letter-spacing:.02em}
+.brand i{font-style:normal;color:var(--coral)}
+.sectors{display:flex;gap:14px;flex-wrap:wrap}
+.sectors a[aria-current]{color:var(--coral)}
+.mast{background:var(--ink);color:#fff;padding:clamp(28px,6vw,56px) 0 clamp(26px,5vw,44px);border-bottom:6px solid var(--coral)}
+.eyebrow{font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--coral);margin:0 0 10px}
+.mast h1{font-size:clamp(36px,7vw,64px);line-height:1.02;letter-spacing:-.02em;margin:0;font-weight:700}
+.mast h1 span{color:var(--coral)}
+.mast .date{margin:14px 0 0;font-size:clamp(16px,2vw,19px);color:#d9d9d9}
+.by{display:flex;align-items:center;gap:12px;margin-top:22px}
+.face{position:relative;width:48px;height:48px;border-radius:50%;background:var(--coral);color:#fff;font-weight:700;display:grid;place-items:center;flex:none;overflow:hidden;font-size:16px}
+.face img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.by b{display:block;font-size:16px}
+.by small{display:block;color:#bdbdbd;font-size:14px}
+.tabs{position:sticky;top:0;z-index:5;background:var(--paper);border-bottom:1px solid var(--line)}
+.tabs .wrap{display:flex;gap:6px;overflow-x:auto;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch;scrollbar-width:thin;padding-top:10px;padding-bottom:10px}
+.tabs a{flex:none;scroll-snap-align:start;white-space:nowrap;text-decoration:none;font-size:15px;font-weight:500;padding:8px 14px;border-radius:999px;border:1px solid var(--line);color:var(--ink);background:var(--paper)}
+.tabs a[aria-selected="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
+.tabs a:hover{border-color:var(--coral)}
+.panel{padding:clamp(22px,5vw,40px) 0 12px;border-bottom:1px solid var(--line)}
+.js .panel{display:none;border-bottom:0}
+.js .panel.on{display:block}
+.panel h2{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--coral);margin:36px 0 10px}
+.panel>h2:first-child{font-size:clamp(26px,4vw,34px);line-height:1.15;margin:0 0 6px;letter-spacing:-.01em;text-transform:none;color:var(--ink)}
+.panel h3{font-size:clamp(19px,2.4vw,22px);line-height:1.3;margin:30px 0 8px}
+.panel p{margin:0 0 14px}
+.lead{font-size:clamp(20px,2.6vw,24px);line-height:1.4;font-weight:500;border-left:4px solid var(--coral);padding-left:16px}
+.k{font-weight:700}
+.note{color:var(--mut);font-size:14px}
+table{width:100%;border-collapse:collapse;margin:8px 0 18px}
+td{padding:6px 8px;border-bottom:1px solid var(--line);font-size:14px}
+td.n{text-align:right;width:48px;font-weight:700}
+.bar{height:10px;background:var(--coral);border-radius:2px}
+.actions{display:flex;gap:18px;flex-wrap:wrap;padding:22px 0;font-size:15px}
+.foot{background:var(--ink);color:#cfcfcf;font-size:14px;padding:28px 0;margin-top:30px}
+.foot a{color:#fff}
+.list{list-style:none;padding:0;margin:24px 0}
+.list li{padding:16px 0;border-bottom:1px solid var(--line)}
+.list a{font-weight:700;font-size:19px}
+.list span{display:block;color:var(--mut);font-size:15px}</style></head><body><div class="top"><div class="wrap"><a class="brand" href="../../">FutureBridge<i>.</i> The River</a><nav class="sectors"><a href="../energy/">Energy</a><a href="../mobility/" aria-current="page">Mobility</a><a href="../packaging/">Packaging</a></nav></div></div><header class="mast"><div class="wrap"><p class="eyebrow">The River · Mobility</p><h1>Mobility<span>,</span> this week</h1><p class="date">Week of 23 to 29 November 2026</p><div class="by"><div class="face" aria-hidden="true">CG<img src="../../assets/chris-guerin-headshot.jpg" alt="" onerror="this.remove()"></div><div><b>Chris Guerin, FutureBridge</b><small>The River: what moved this week, and why it matters</small></div></div></div></header><nav class="tabs" aria-label="Categories"><div class="wrap" role="tablist"><a href="#c01" role="tab" aria-selected="true">Vehicle OS and software platform</a><a href="#c02" role="tab" aria-selected="false">E/E architecture and compute</a><a href="#c03" role="tab" aria-selected="false">ADAS and autonomy</a><a href="#c04" role="tab" aria-selected="false">Propulsion and powertrain</a><a href="#c05" role="tab" aria-selected="false">Battery and energy storage</a><a href="#c06" role="tab" aria-selected="false">Power electronics and vehicle semiconductors</a><a href="#c07" role="tab" aria-selected="false">Connectivity, V2X and security</a><a href="#c08" role="tab" aria-selected="false">Chassis, suspension and steering</a><a href="#c09" role="tab" aria-selected="false">Braking</a><a href="#c10" role="tab" aria-selected="false">Body, interior and HMI</a><a href="#c11" role="tab" aria-selected="false">Manufacturing and platform</a><a href="#c12" role="tab" aria-selected="false">Charging and energy infrastructure</a><a href="#c13" role="tab" aria-selected="false">Business model, fleet and ownership economics</a><a href="#c22" role="tab" aria-selected="false">Vehicle materials</a></div></nav><main class="wrap"><section class="panel" id="c01"><h2>Vehicle OS and software platform</h2><p class="note">23 stories collected this week</p>
+<h2>The week in one line</h2>
+<p class="lead">Software started to carry a price tag this week: one carmaker sold faster charging as an update, and fleet buyers asked for data connections before features.</p>
+<p>A quiet week in this category: most of what we collected was market-size releases and trade-show previews, so this edition is short.</p>
+<h2>Top stories</h2>
+<h3>1. Faster charging arrives as a software update</h3>
+<p><span class="k">What happened.</span> XPeng said at its AI Day on 25 November that existing cars on its 5C charging platform will move to 6C by an over-the-air update, with no hardware change, cutting a 10 to 80% charge to 10.7 minutes. The same event set its new driver assistance software, VLA 2.0, for six top models from December, and paid smart driving for new buyers outside China from the second quarter of 2027. Earlier buyers keep lifetime access. (<a href="https://cnevpost.com/2026/11/25/xpeng-ramps-up-physical-ai-push-2026-ai-day/">source</a>)</p>
+<p><span class="k">Why it matters.</span> Charging time is a hardware specification on most cars. Releasing it later by software only works if the battery and power electronics were built with headroom from day one.</p>
+<p><span class="k">Our read.</span> The release cadence, not the launch, is becoming the product. Buyers will start comparing what a car gains in its second year, and carmakers without that headroom will struggle to answer.</p>
+<p><span class="k">What to watch.</span> The December VLA 2.0 rollout, and how the 2027 pricing for smart driving lands with buyers outside China.</p>
+<h3>2. Fleets want APIs, not another app</h3>
+<p><span class="k">What happened.</span> At the Fleet Forward conference in the United States, a panel of fleet managers and carmaker connected-services teams said fleets want earlier visibility of model availability, configuration changes and production timing. One data provider said it can see about 13,000 vehicle signals, but fleets need data organised around cost, downtime and safety. A carmaker fleet executive cited one large customer using 12 different systems to reach its data. (<a href="https://www.automotive-fleet.com/articles/what-fleet-managers-really-want-from-automakers">source</a>)</p>
+<p><span class="k">Why it matters.</span> Mixed fleets buy from several makers. Each carmaker platform that does not plug into the fleet's existing tools is a cost to the buyer, not a service.</p>
+<p><span class="k">Our read.</span> Fleet software will be won by whoever integrates, not whoever has the richest app. Carmakers that publish clean data connections may sell more vans than those that build their own portals.</p>
+<p><span class="k">What to watch.</span> Whether carmaker connected-services teams announce shared data formats or deeper telematics partnerships in 2027.</p>
+<h2>The thread</h2>
+<p>Both stories put a value on software after the sale. One carmaker earns it by releasing performance it held back; fleets will pay for it only when data drops into their own systems. In both cases the test is what the vehicle can still deliver after it leaves the plant.</p>
+<p class="note">Sources are linked on every story. Facts are as reported by the linked outlets in the week; our read is opinion. The River is written by Chris Guerin at FutureBridge.</p></section>
+<section class="panel" id="c02"><h2>E/E architecture and compute</h2><p class="note">21 stories collected this week</p>
+<h2>The week in one line</h2>
+<p class="lead">Memory, not processing power, became the constraint on the next generation of car computers.</p>
+<p>A quiet week in this category: most of what we collected was market-size releases and trade-show previews, so this edition is short.</p>
+<h2>Top stories</h2>
+<h3>1. Tesla trims memory on its next driving computer</h3>
+<p><span class="k">What happened.</span> Tesla confirmed that its next self-driving computer, AI4.5, will carry 48 gigabytes of memory, 24 per chip, instead of the planned 64. The chief executive cited rising memory costs and bandwidth limits. The board uses LPDDR5X memory and is expected in production around mid-2027. (<a href="https://www.notateslaapp.com/news/5066/tesla-confirms-its-next-gen-fsd-computer-ai45-will-now-include-less-ram-than-planned">source</a>)</p>
+<p><span class="k">Why it matters.</span> Large driving models live in memory. When memory prices rise because data centres are buying the same parts, the car computer bill of materials moves with them.</p>
+<p><span class="k">Our read.</span> Car makers have planned compute roadmaps around chip performance. The binding limit for the next three years may be memory supply and price instead, which favours leaner models and tighter software.</p>
+<p><span class="k">What to watch.</span> Memory contract prices into 2027, and whether other makers of central car computers revise their own specifications.</p>
+<h3>2. A digital model of the wiring speeds up repairs on the line</h3>
+<p><span class="k">What happened.</span> Mercedes-Benz and the start-up Arena Physica announced a global partnership on 23 November. Arena's Atlas system builds a digital model of the vehicle's electrical architecture so that AI agents can help assembly-line technicians find faults. In the first phase at the Tuscaloosa plant in Alabama, on the GLE and GLS, technicians diagnosed and repaired electrical issues 20 to 30% faster. More plants are planned. (<a href="https://www.wardsauto.com/news/ai-platform-will-help-mercedes-benz-assembly-line-workers-diagnose-electric/875750/">source</a>)</p>
+<p><span class="k">Why it matters.</span> Electrical faults are among the hardest to trace at end of line, and the complexity grows with every zone controller and software function added.</p>
+<p><span class="k">Our read.</span> The same model of the electrical architecture that helps the plant could later help the workshop and the warranty desk. That makes the architecture data itself an asset worth owning.</p>
+<p><span class="k">What to watch.</span> Which plants are added next, and whether the tool moves from production into service.</p>
+<h2>The thread</h2>
+<p>The week showed two costs of complexity in car electronics. One is paid in memory chips; the other in hours at the end of the line. Both point to the same answer: fewer, better-understood systems are worth more than raw capacity.</p>
+<p class="note">Sources are linked on every story. Facts are as reported by the linked outlets in the week; our read is opinion. The River is written by Chris Guerin at FutureBridge.</p></section>
+<section class="panel" id="c03"><h2>ADAS and autonomy</h2><p class="note">43 stories collected this week</p>
+<h2>The week in one line</h2>
+<p class="lead">Hands-free driving assistance moved from premium feature to cost battle, as a major supplier promised similar performance at half the cost.</p>
+<h2>Top stories</h2>
+<h3>1. Aptiv launches a cheaper, open driver assistance platform</h3>
+<p><span class="k">What happened.</span> Aptiv introduced PRISM, a driver assistance platform covering everything from basic warnings to hands-free systems (Levels 0 to 2++) on one design. It claims performance comparable to leading hands-free systems at half the cost, needs no high-definition map, and is open to third-party chips, sensors, software and cloud services. It will be shown at CES 2027. No customer or production date was named. (<a href="https://finviz.com/news/425189/aptiv-introduces-next-generation-adas-platform-purpose-built-for-the-ai-era">source</a>)</p>
+<p><span class="k">Why it matters.</span> Carmakers want hands-free driving across mid-priced models, not just flagships. One scalable platform without map costs changes the per-car sum.</p>
+<p><span class="k">Our read.</span> An open platform lets carmakers swap chips and software without changing supplier, which shifts margin away from closed full-stack offers. The claim needs a named customer before it moves the market.</p>
+<p><span class="k">What to watch.</span> The CES 2027 showing in January and the first named production programme.</p>
+<h3>2. XPeng takes its driver assistance abroad and prices it</h3>
+<p><span class="k">What happened.</span> At its AI Day on 25 November, XPeng said first deliveries of its driver assistance software outside China are targeted for the first half of 2027, after tests in Germany, the Netherlands and France. Paid smart driving for new buyers outside China starts in the second quarter of 2027. It also plans a vision-only robotaxi, Yoyo-01, in 2027, acting as technology provider rather than operator. (<a href="https://cnevpost.com/2026/11/25/xpeng-ramps-up-physical-ai-push-2026-ai-day/">source</a>)</p>
+<p><span class="k">Why it matters.</span> European buyers have so far met Chinese carmakers on price and range. Software that matches or beats local systems would open a second front.</p>
+<p><span class="k">Our read.</span> The provider-not-operator stance is the more important signal. It suggests XPeng wants to sell its autonomy stack to fleets and carmakers, which makes it a supplier as well as a rival.</p>
+<p><span class="k">What to watch.</span> European type approval for its assistance features ahead of the first half of 2027.</p>
+<h3>3. Hyundai Mobis sells its lamp business to fund autonomy and robotics</h3>
+<p><span class="k">What happened.</span> Hyundai Mobis shareholders approved the spin-off of its lamp business on 24 November with 81.5% of votes cast. The new company will be sold outright to OPmobility for about 600 billion Korean won, with closing targeted for the second half of 2027. Mobis named electrification, software-defined vehicles, autonomous driving and robotics as its focus. (<a href="https://news.mtn.co.kr/article/2026112417313728384">source</a>)</p>
+<p><span class="k">Why it matters.</span> Tier 1 suppliers are selling mature hardware lines to fund software and sensing, where margins and growth are expected.</p>
+<p><span class="k">Our read.</span> Lighting was once a differentiator; now it is a business to sell. More large suppliers will prune portfolios this way, and the buyers will be specialists consolidating mature parts.</p>
+<p><span class="k">What to watch.</span> Regulatory approvals and closing in the second half of 2027.</p>
+<h2>The thread</h2>
+<p>Each story this week is about who pays for autonomy. A supplier cuts the price of hands-free driving, a Chinese carmaker plans to charge for it abroad, and a Korean supplier sells a mature business to afford it. The technology is converging; the business models are not.</p>
+<p class="note">Sources are linked on every story. Facts are as reported by the linked outlets in the week; our read is opinion. The River is written by Chris Guerin at FutureBridge.</p></section>
+<section class="panel" id="c04"><h2>Propulsion and powertrain</h2><p class="note">58 stories collected this week</p>
+<h2>The week in one line</h2>
+<p class="lead">Brussels set the economics of two powertrains in one week: a cap on imported hybrids and toll-free electric trucks to 2031.</p>
+<h2>Top stories</h2>
+<h3>1. Europe caps imported hybrids</h3>
+<p><span class="k">What happened.</span> The Commission imposed a provisional safeguard on imports of new full, mild and plug-in hybrid cars, after opening an investigation on its own initiative on 30 October. Origins above 2% of 2025 imports get a country quota at their 2025 volume plus slightly above 15%; the rest share a residual quota. Imports above quota are not permitted. The quotas run quarterly from 1 December 2026 to 18 June 2027. The European Economic Area, Ukraine, Kenya and small developing exporters are excluded. The Commission names China, Morocco and Serbia as the fastest growing sources. (<a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R2614">source</a>)</p>
+<p><span class="k">Why it matters.</span> Hybrids are the volume bridge to the EU fleet carbon dioxide targets. A hard volume cap, unlike a tariff, cannot be paid away.</p>
+<p><span class="k">Our read.</span> The scarce asset is now quota, not price. Non-EU producers will localise hybrid assembly in Europe rather than absorb the cap, so the measure may speed up foreign plants in Europe more than it protects incumbent ones.</p>
+<p><span class="k">What to watch.</span> How fast the first quarterly quotas fill in early 2027, and whether definitive measures follow before 18 June 2027.</p>
+<h3>2. Electric trucks can ride toll free until mid-2031</h3>
+<p><span class="k">What happened.</span> Directive (EU) 2026/2610, published on 27 November, lets member states exempt zero-emission trucks from road tolls until 30 June 2031. From July 2031 the discount is capped at 75%. Discounts for low-emission trucks are allowed only alongside a zero-emission exemption. The directive also resets the 2030 reference trajectory used for toll classes from a 43% to a 30% reduction. (<a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026L2610">source</a>)</p>
+<p><span class="k">Why it matters.</span> Tolls are one of the largest running costs in long-haul trucking, so the exemption moves the date at which a battery truck matches diesel on total cost.</p>
+<p><span class="k">Our read.</span> Because the exemption is a national choice, parity will arrive country by country. A truck leased in 2027 will see the step-down inside its lease, which pulls demand forward into 2027 to 2030.</p>
+<p><span class="k">What to watch.</span> Which member states apply the full exemption when they transpose the directive.</p>
+<h3>3. Electric timber trucks finish a Swedish trial</h3>
+<p><span class="k">What happened.</span> The Forestry Research Institute of Sweden closed its TREE pilot in November, after running 12 battery-electric Scania trucks from 2023. They hauled timber from seven forestry sites, from Småland to Norrland, at loads of 64 to 94 tonnes and in temperatures down to minus 30 C. One woodchip truck carries 624 kilowatt hours of battery. (<a href="https://chargedevs.com/newswire/hefty-scania-electric-trucks-transport-timber-in-swedish-pilot/">source</a>)</p>
+<p><span class="k">Why it matters.</span> Forestry is heavy, remote and cold: about the hardest duty cycle for a battery truck.</p>
+<p><span class="k">Our read.</span> Heavy niches electrify first where routes are fixed and charging sits at the mill. The evaluation data will matter more than the weight records.</p>
+<p><span class="k">What to watch.</span> The performance evaluation that will set the next steps for the sector.</p>
+<h2>Below the radar</h2>
+<p><span class="k">Hydrogen goes to the farm.</span> A University of Bonn project has finished a prototype hydrogen fuel cell tractor with 350 bar tanks, refuelled from a mobile 500 bar station so no extra compressor is needed. It now collects efficiency data against diesel tractors. (<a href="https://oilprice.com/Energy/Energy-General/After-Flopping-in-Cars-Hydrogen-Gets-a-Second-Shot-on-German-Farms.html">source</a>)</p>
+<h2>The thread</h2>
+<p>Both rules this week act on volume and running cost rather than on technology. For hybrids the constraint is now a quota; for trucks it is a national toll decision with a 2031 cliff. Planning now runs on regulatory calendars as much as product ones.</p>
+<p class="note">Sources are linked on every story. Facts are as reported by the linked outlets in the week; our read is opinion. The River is written by Chris Guerin at FutureBridge.</p></section>
+<section class="panel" id="c05"><h2>Battery and energy storage</h2><p class="note">53 stories collected this week</p>
+<h2>The week in one line</h2>
+<p class="lead">Battery value is regrouping: a chemicals major retreated to cathodes, a carmaker licensed its cells, and grid storage took the volume.</p>
+<h2>Top stories</h2>
+<h3>1. BASF sells its battery recycling to cylib</h3>
+<p><span class="k">What happened.</span> BASF signed on 20 November to sell its battery recycling business in Europe and North America to cylib, including the black mass plant and prototype plant at Schwarzheide. Its battery materials division will focus only on cathode active materials. It is also seeking partners for its mothballed sites at Battle Creek, Michigan, and Harjavalta, Finland. Closing is expected in the second or third quarter of 2027. (<a href="https://chargedevs.com/newswire/basf-to-sell-battery-recycling-business-to-cylib-focus-on-cathode-active-materials/">source</a>)</p>
+<p><span class="k">Why it matters.</span> Recycling is moving from diversified chemical groups to specialists, just as EU recycled-content rules approach.</p>
+<p><span class="k">Our read.</span> Buyers of recycled material will deal with smaller, focused counterparties. Carmakers that want secure black mass should contract it now, while the map is being redrawn.</p>
+<p><span class="k">What to watch.</span> Regulatory approval and closing in mid-2027, and who takes on Battle Creek and Harjavalta.</p>
+<h3>2. Ford ships its first Michigan LFP cells</h3>
+<p><span class="k">What happened.</span> The first lithium iron phosphate prismatic cells left Ford's BlueOval Battery Park Michigan for prototypes of its Fathom electric pickup. The cells use CATL technology. The line makes 40 cells a minute, the pack is structural and power electronics sit inside it. Volume production starts in 2027. (<a href="https://chargedevs.com/newswire/ford-ships-first-battery-cells-from-michigan-plant-for-fathom-electric-pickup/">source</a>)</p>
+<p><span class="k">Why it matters.</span> Licensing a proven Chinese chemistry for a US-built cell gets lithium iron phosphate cost without the import exposure.</p>
+<p><span class="k">Our read.</span> The technology licence, not the joint venture, is becoming the western route to cheap cells. Expect more of them.</p>
+<p><span class="k">What to watch.</span> Volume production in 2027, ahead of the Fathom launch.</p>
+<h3>3. Grid storage takes the volume</h3>
+<p><span class="k">What happened.</span> Some 15.6 gigawatt hours of grid-scale battery storage came online in October, taking the year-to-date total to 229.8 gigawatt hours. The outlet puts global growth at 42% year to date and Europe at nearly 200%. (<a href="https://www.energy-storage.news/global-grid-scale-bess-deployments-up-42-in-ytd-europe-nearly-200/">source</a>)</p>
+<p><span class="k">Why it matters.</span> Grid storage now absorbs cell capacity that slower car demand left idle.</p>
+<p><span class="k">Our read.</span> The price benchmark for lithium iron phosphate cells is moving from cars to the grid, and Europe is where that market is growing fastest.</p>
+<p><span class="k">What to watch.</span> Full-year 2026 deployment figures in January.</p>
+<h3>4. A US lithium mine costs 31% more</h3>
+<p><span class="k">What happened.</span> Construction costs at the Thacker Pass lithium project in Nevada have risen by about 31%, nearly $900 million, on labour shortages, wages, tariffs and inflation. It aims for 40,000 tonnes of lithium a year, with construction finishing in 2027 and operations from 2028. (<a href="https://oilprice.com/Metals/Commodities/Why-Trumps-Flagship-Lithium-Project-Now-Costs-31-More-Than-Planned.html">source</a>)</p>
+<p><span class="k">Why it matters.</span> Thacker Pass is the flagship of the US effort to reduce reliance on Chinese refining.</p>
+<p><span class="k">Our read.</span> The western cost premium is in labour and construction, not in the ore. That premium will follow every project behind it.</p>
+<p><span class="k">What to watch.</span> Construction completion in 2027.</p>
+<h2>Below the radar</h2>
+<p><span class="k">A drop-in switch to LFP.</span> Forsee Power launched a lithium iron phosphate version of its ZEN 8 battery for compact off-highway machines, with the same dimensions and mounting as the nickel version and no liquid cooling. It is made in France for the EU Battery Regulation. (<a href="https://chargedevs.com/newswire/forsee-power-launches-zen-8-lfp-battery-for-compact-off-highway-machinery/">source</a>)</p>
+<h2>The thread</h2>
+<p>Every part of the chain moved towards focus this week: cathodes at BASF, licensed cells at Ford, and grid storage as the volume buyer. Cost, not chemistry, decided each move.</p>
+<p class="note">Sources are linked on every story. Facts are as reported by the linked outlets in the week; our read is opinion. The River is written by Chris Guerin at FutureBridge.</p></section>
+<section class="panel" id="c06"><h2>Power electronics and vehicle semiconductors</h2><p class="note">24 stories collected this week</p>
+<h2>The week in one line</h2>
+<p class="lead">Heat is the limit in power electronics, and this week's answers came from packaging and materials rather than new chips.</p>
+<h2>Top stories</h2>
+<h3>1. An inverter cooled straight through the chip</h3>
+<p><span class="k">What happened.</span> Littelfuse described a traction inverter module for commercial vehicles that solders chips directly onto a liquid-cooled base, with no direct-bonded copper substrate. The coolant, water-glycol or oil, provides the insulation. A ten-layer thermal stack falls to three. In tests, four 150 ampere chips carried 800 amperes using oil. On a simulated German truck route the module took 97% less damage per run, about 30 times the life. Its application engineer says what kills an inverter "in the end is temperature swing". (<a href="https://www.powerelectronicsnews.com/power-corner-littelfuses-martin-schulz-on-direct-liquid-cooling-for-commercial-vehicle-inverters/">source</a>)</p>
+<p><span class="k">Why it matters.</span> Trucks need about 16,000 operating hours against 8,000 for a car, so thermal cycling, not peak power, sets the design.</p>
+<p><span class="k">Our read.</span> If cooling lets a cheaper chip carry more current, packaging becomes the differentiator in truck inverters, and device makers lose some pricing power. The oil version, sharing the gearbox loop, is the one to back.</p>
+<p><span class="k">What to watch.</span> Whether a commercial vehicle programme adopts direct cooling; no date has been given.</p>
+<h3>2. Diamond wafers reach 200 millimetres</h3>
+<p><span class="k">What happened.</span> Diamond Foundry announced a 200 millimetre single-crystal diamond platform on 6 November, up from 100 millimetres. Others have shown reproducible 3 inch wafers. Diamond offers a bandgap of about 5.5 electronvolts and thermal conductivity above 2,000 watts per metre kelvin. Not all details are disclosed, and polish, uniformity, defects and yield are still to be shown. (<a href="https://www.powerelectronicsnews.com/200-mm-single-crystal-diamond-opens-new-perspective-for-power-electronics/">source</a>)</p>
+<p><span class="k">Why it matters.</span> Wafer size sets cost per device; small wafers have kept diamond a lab material.</p>
+<p><span class="k">Our read.</span> Diamond's first commercial job will be as a heat spreader in packages, not as a switch. That is years ahead of diamond transistors.</p>
+<p><span class="k">What to watch.</span> Published defect and yield data for the 200 millimetre wafers.</p>
+<h3>3. A buyer for solid-state transformer insulation</h3>
+<p><span class="k">What happened.</span> Standex Electronics acquired IsoGap, a North Carolina State University spinoff that works on isolation for medium-frequency transformers in solid-state transformers. Standex will open a power magnetics research centre in Raleigh. Targets include AI data centres, electric vehicle charging and battery storage. (<a href="https://chargedevs.com/newswire/standex-electronics-acquires-solid-state-transformer-isolation-specialist-isogap/">source</a>)</p>
+<p><span class="k">Why it matters.</span> As solid-state transformers scale in voltage and frequency, partial discharge in the insulation limits their life.</p>
+<p><span class="k">Our read.</span> Insulation, not the semiconductor, is the next bottleneck for solid-state transformers in megawatt chargers.</p>
+<p><span class="k">What to watch.</span> The Raleigh centre opening and first customer designs.</p>
+<h2>Below the radar</h2>
+<p><span class="k">Busbars instead of heavy copper.</span> Würth Elektronik ICS launched a press-fit vertical busbar for circuit boards, measured at up to 53.5 K cooler at 185 amperes. It lets designers use standard boards instead of heavy-copper ones. (<a href="https://chargedevs.com/newswire/wurth-elektronik-ics-introduces-powerbusbar-pf-a-vertical-press-fit-busbar-for-pcbs/">source</a>)</p>
+<h2>The thread</h2>
+<p>Three stories, one theme: the gains came from getting heat out and holding voltage off, not from faster switches. The suppliers who own the package and the insulation gained ground this week.</p>
+<p class="note">Sources are linked on every story. Facts are as reported by the linked outlets in the week; our read is opinion. The River is written by Chris Guerin at FutureBridge.</p></section>
+<section class="panel" id="c07"><h2>Connectivity, V2X and security</h2><p class="note">24 stories collected this week</p>
+<h2>The week in one line</h2>
+<p class="lead">Europe set a date that forces older fast chargers to accept bank cards, and a carrier tested a dedicated network slice for robots.</p>
+<p>A quiet week in this category: most of what we collected was market-size releases and trade-show previews, so this edition is short.</p>
+<h2>Top stories</h2>
+<h3>1. Card readers become mandatory on older fast chargers from January</h3>
+<p><span class="k">What happened.</span> From 1 January 2027, under the Alternative Fuels Infrastructure Regulation, existing public paid chargers of 50 kilowatts and above built before 13 April 2024 on the trans-European transport network, or within 3 kilometres of it, and at secure truck parking areas must accept payment cards or contactless card devices. An operator app alone does not comply. Chargers that are replaced count as new and must also support the ISO 15118-20 plug and charge standard from 2027. (<a href="https://www.innobu.com/en/articles/afir-card-payment-existing-fast-chargers-2027.html">source</a>)</p>
+<p><span class="k">Why it matters.</span> Payment and identification are the connected layer of public charging. Retrofitting hardware on existing sites costs money and time, four weeks before the deadline.</p>
+<p><span class="k">Our read.</span> Some operators will choose to replace old units rather than retrofit, which pulls forward plug and charge. That makes vehicle and charger certificate handling a live security question in 2027, not a future one.</p>
+<p><span class="k">What to watch.</span> Compliance at the deadline on 1 January 2027 and how member states enforce it.</p>
+<h3>2. A network slice keeps a delivery robot under control</h3>
+<p><span class="k">What happened.</span> LG Uplus tested 5G standalone service, which uses only 5G base stations and core, on a DAL-e Delivery robot at the Hyundai Motor and Kia headquarters in Seoul on 19 November, with the carmakers' Robotics Lab. Control data for moving and stopping ran on its own dedicated network slice, with camera and sensor data on another. No latency figures were published. (<a href="https://www.digitaltoday.co.kr/en/view/131545/lg-uplus-hyundai-motor-kia-successful-5g-sa-test-delivery-robots">source</a>)</p>
+<p><span class="k">Why it matters.</span> Separating safety-critical control from bulky video is what a robot or connected vehicle needs from a shared public network.</p>
+<p><span class="k">Our read.</span> Network slicing has been promised for years. A live test on an operating robot is a step, but the value will only be clear once carriers publish guaranteed figures.</p>
+<p><span class="k">What to watch.</span> The carrier's commercial 5G standalone launch and any figures it publishes for latency and reliability.</p>
+<h2>The thread</h2>
+<p>Both stories are about trusted connections between a machine and the network around it. One is a payment rule with a fixed date; the other is a test of how to keep control traffic safe. Connectivity is becoming infrastructure with obligations attached.</p>
+<p class="note">Sources are linked on every story. Facts are as reported by the linked outlets in the week; our read is opinion. The River is written by Chris Guerin at FutureBridge.</p></section>
+<section class="panel" id="c08"><h2>Chassis, suspension and steering</h2><p class="note">7 stories collected this week</p>
+<p>A quiet week for chassis and steering: two stories we could check. The rest were market-size releases with nothing to verify.</p>
+<h2>The week in one line</h2>
+<p class="lead">Steer-by-wire is now a priced option on a mass-market Chinese SUV, and the electric steering business behind it is still winning long contracts.</p>
+<h2>Top stories</h2>
+<h3>1. BYD sells drive-by-wire as a 20,000 yuan option on the new Tang</h3>
+<p><span class="k">What happened.</span> BYD launched the third-generation Tang electric SUV on 24 November from 187,900 yuan. A drive-by-wire chassis package, covering steer-by-wire and brake-by-wire, is offered as a 20,000 yuan option. BYD claims the system responds more than 25% faster. Reports differ on which trims can take the package, and no supplier was named. (<a href="https://technode.com/2026/11/25/byd-launches-third-generation-tang-ev-with-850km-range-and-steer-by-wire-technology/">source</a>)</p>
+<p><span class="k">Why it matters.</span> Steer-by-wire removes the mechanical column between the wheel and the rack. Once a carmaker can price it as an option in a high-volume segment, the cost and validation case stops being a premium-car argument.</p>
+<p><span class="k">Our read.</span> The option price is the real news. At around a tenth of the entry price it looks like a figure set to build volume and data, not to recover the engineering cost, and it puts pressure on others to show a price of their own.</p>
+<p><span class="k">What to watch.</span> Take-up of the option in the first months of deliveries, and whether BYD names its steering and braking suppliers.</p>
+<h3>2. Hyundai Mobis wins about USD 744 million of electric steering and brake work</h3>
+<p><span class="k">What happened.</span> Hyundai Mobis said it won orders worth about 1 trillion won (USD 744 million) from carmakers in Europe and North America for electronic power steering and its integrated electronic brake. The work covers sedans, SUVs and pickups, starts in three to four years and runs for up to eight. Customers were not named. The company said electromechanical braking and steer-by-wire come next. (<a href="https://www.koreatimes.co.kr/business/companies/20261125/hyundai-mobis-wins-744-mil-orders-from-clients-in-europe-north-america">source</a>)</p>
+<p><span class="k">Why it matters.</span> These are long contracts for the electric steering that by-wire systems build on. Who holds them now is well placed when carmakers move to the next step.</p>
+<p><span class="k">Our read.</span> Western carmakers are still buying conventional electric steering for programmes that run into the mid 2030s. Steer-by-wire will arrive as an option layered over that base, not as a sudden replacement.</p>
+<p><span class="k">What to watch.</span> Any named customer, and the company's first steer-by-wire production award.</p>
+<h2>The thread</h2>
+<p>The week showed two speeds. A Chinese carmaker is already selling steer-by-wire as a priced option, while Western programmes are still locking in conventional electric steering for the next decade. The gap between them is now a matter of price and appetite, not technology.</p>
+<p class="note">Sources are linked on every story. Facts are as reported by the linked outlets in the week; our read is opinion. The River is written by Chris Guerin at FutureBridge.</p></section>
+<section class="panel" id="c09"><h2>Braking</h2><p class="note">6 stories collected this week</p>
+<h2>The week in one line</h2>
+<p class="lead">Brake-by-wire is spreading from passenger cars into autonomous delivery vehicles, while the aftermarket consolidates.</p>
+<h2>Top stories</h2>
+<h3>1. Hyundai Mobis wins long contracts for its integrated electronic brake</h3>
+<p><span class="k">What happened.</span> Hyundai Mobis said it won orders worth about 1 trillion won (USD 744 million) from carmakers in Europe and North America for its integrated electronic brake together with electronic power steering. Supply starts in three to four years and runs for up to eight. Customers were not named. The company said electromechanical braking is its next step. (<a href="https://www.koreatimes.co.kr/business/companies/20261125/hyundai-mobis-wins-744-mil-orders-from-clients-in-europe-north-america">source</a>)</p>
+<p><span class="k">Why it matters.</span> An integrated electronic brake combines the booster and stability control in one unit. It is the platform that brake-by-wire and electromechanical brakes are built on.</p>
+<p><span class="k">Our read.</span> Asian suppliers are now winning the base braking platforms for Western programmes. That matters more than headline brake-by-wire launches, because the base unit decides who supplies the upgrade.</p>
+<p><span class="k">What to watch.</span> Named customers, and the timing of the company's electromechanical brake.</p>
+<h3>2. Leekr takes brake-by-wire for low-speed autonomous vehicles to Europe</h3>
+<p><span class="k">What happened.</span> Chinese supplier Leekr offers two units, a two-box decoupled system and a one-box system, for low-speed autonomous vehicles. Each is paired with a separate redundant brake unit to meet the braking redundancy needed at SAE Level 4, with a response time under 150 milliseconds. Its customers today are Chinese makers of autonomous delivery vehicles and street sweepers. It is now taking the systems to Europe, with no European customer or date given. (<a href="https://www.automotiveworld.com/news/leekr-takes-autonomous-vehicle-brake-by-wire-to-europe/">source</a>)</p>
+<p><span class="k">Why it matters.</span> Driverless vehicles need a second, independent way to stop. Redundant brake-by-wire is one of the hardware gates for any vehicle with no driver.</p>
+<p><span class="k">Our read.</span> Low-speed delivery and municipal vehicles are where brake-by-wire redundancy will be proven at scale, years before most passenger cars need it. Chinese suppliers have the volume experience to lead there.</p>
+<p><span class="k">What to watch.</span> A first European customer, and how the units are certified under European rules.</p>
+<h3>3. Phinia agrees to buy the FMP Group brake business in Asia-Pacific</h3>
+<p><span class="k">What happened.</span> Phinia signed an agreement to buy the core business assets of the FMP Group, which designs, makes and sells brake components for the Asia-Pacific aftermarket, with operations in Australia, Thailand and Malaysia. The price is about USD 160 million, including rights to the Bendix brand in Australia and some Asia-Pacific markets. The business brings about USD 120 million of annual revenue. Closing is expected in the first half of 2027, subject to approvals and confirmatory insolvency proceedings. (<a href="https://www.aftermarketnews.com/monday-phinia-to-acquire-the-business-of-the-fmp-group-with-operations-in-australia-thailand-and-malaysia/">source</a>)</p>
+<p><span class="k">Why it matters.</span> Friction brakes are needed whatever the powertrain, which makes them a steady aftermarket line as engine parts decline.</p>
+<p><span class="k">Our read.</span> Engine-heavy suppliers are buying brakes to hedge against falling engine aftermarket demand. Expect more deals of this kind, often at distressed prices.</p>
+<p><span class="k">What to watch.</span> Regulatory approval and completion in the first half of 2027.</p>
+<h2>Below the radar</h2>
+<p><span class="k">Brake-by-wire as a paid extra.</span> BYD's new Tang offers a 20,000 yuan drive-by-wire package that includes brake-by-wire as well as steer-by-wire, on a car priced from 187,900 yuan. (<a href="https://technode.com/2026/11/25/byd-launches-third-generation-tang-ev-with-850km-range-and-steer-by-wire-technology/">source</a>)</p>
+<h2>The thread</h2>
+<p>Braking moved on three fronts. The electronic base units are being locked in for the next decade, redundant brake-by-wire is going abroad with driverless delivery vehicles, and the friction aftermarket is consolidating. Each step shifts value from hydraulics towards electronics and software, while the pads and discs stay a steady business.</p>
+<p class="note">Sources are linked on every story. Facts are as reported by the linked outlets in the week; our read is opinion. The River is written by Chris Guerin at FutureBridge.</p></section>
+<section class="panel" id="c10"><h2>Body, interior and HMI</h2><p class="note">9 stories collected this week</p>
+<h2>The week in one line</h2>
+<p class="lead">The cabin is being redesigned around fewer separate parts: speakers move out of the doors and lights move into the trim.</p>
+<h2>Top stories</h2>
+<h3>1. Sennheiser puts the whole speaker array in the dashboard</h3>
+<p><span class="k">What happened.</span> Sennheiser presented Scenico with Ambeo, a patented loudspeaker array software module that delivers immersive sound from transducers in a single compact zone of the dashboard. It says the approach can remove loudspeakers from the doors, making disassembly and recycling easier and improving wading depth for off-road vehicles. (<a href="https://www.automotiveinteriorsworld.com/news/sound-system/new-technology-from-sennheiser-provides-more-immersive-in-cabin-audio-experience.html">source</a>)</p>
+<p><span class="k">Why it matters.</span> Door speakers drive wiring, cut-outs and sealing in every door. Taking them out simplifies the door module and frees designers.</p>
+<p><span class="k">Our read.</span> Software is replacing hardware count in audio. If the sound holds up, carmakers will trade door speakers for a dashboard array to save cost and weight, and premium audio becomes a software licence rather than a speaker count.</p>
+<p><span class="k">What to watch.</span> A first named production vehicle using the dashboard array.</p>
+<h3>2. Honda brings Dolby Atmos to its Avancier SUV</h3>
+<p><span class="k">What happened.</span> Dolby said Dolby Atmos is integrated in the new Honda Avancier SUV, the first time a Japanese carmaker has done so for the Japanese market. The Avancier rolls out across Asia-Pacific markets including Japan, Thailand and China. (<a href="https://www.automotiveinteriorsworld.com/news/sound-system/honda-integrates-dolby-atmos-into-new-avancier-suv.html">source</a>)</p>
+<p><span class="k">Why it matters.</span> Branded immersive audio has spread from luxury cars to mainstream SUVs, and it is now part of how carmakers sell the cabin in Asia.</p>
+<p><span class="k">Our read.</span> Audio is becoming a branded, licensed feature like a streaming service. Carmakers that buy it gain a marketing line, but cede some of the experience to a technology brand.</p>
+<p><span class="k">What to watch.</span> Whether Dolby Atmos follows on other Japanese models outside Asia-Pacific.</p>
+<h3>3. A blind-spot light built into the A-pillar trim</h3>
+<p><span class="k">What happened.</span> DP Patterning showed a prototype, made with Artifex Systems, a Tata AutoComp company, and ams OSRAM, that puts a blind-spot warning light directly into the moulded A-pillar trim on a flexible copper-clad aluminium circuit, instead of fitting it as a separate part. The circuit is patterned at the company's new plant in Norrkoping, Sweden. (<a href="https://www.automotiveinteriorsworld.com/news/lighting/dp-patterning-demonstrates-flexible-circuits-for-integrated-vehicle-lighting.html">source</a>)</p>
+<p><span class="k">Why it matters.</span> Every separate light is a part to source, fit and wire. Building it into the trim removes a component and an assembly step.</p>
+<p><span class="k">Our read.</span> Integrated electronics in trim is the interior version of the drive to cut parts count. The test is durability across a curved part over a vehicle's life, which a prototype cannot yet show.</p>
+<p><span class="k">What to watch.</span> Any production nomination, and validation results for the curved circuit.</p>
+<h2>Below the radar</h2>
+<p><span class="k">Recycled materials get a consumer brand.</span> Renault is extending its Renative label across the car to make circular materials visible to buyers. In the Scenic E-Tech the seat textile is 98% recycled, the dashboard structure 80% recycled polypropylene and the headliner 99.5% recycled plastic bottles. (<a href="https://www.automotiveinteriorsworld.com/news/materials/renault-puts-its-renative-circular-materials-strategy-in-the-spotlight.html">source</a>)</p>
+<h2>The thread</h2>
+<p>The common thread is integration. Speakers, lights and materials are being redesigned so the cabin has fewer separate parts and a clearer story for the buyer. Suppliers that sell the integration, in software, circuits or materials, gain ground on those that sell one more component.</p>
+<p class="note">Sources are linked on every story. Facts are as reported by the linked outlets in the week; our read is opinion. The River is written by Chris Guerin at FutureBridge.</p></section>
+<section class="panel" id="c11"><h2>Manufacturing and platform</h2><p class="note">69 stories collected this week</p>
+<h2>The week in one line</h2>
+<p class="lead">Humanoid robots moved from demonstrations to named factory tasks, while carmakers looked for work beyond cars.</p>
+<h2>Top stories</h2>
+<h3>1. Volvo Cars trains humanoids at Ghent</h3>
+<p><span class="k">What happened.</span> Volvo Cars is training Hexagon Robotics humanoids at its Ghent plant on a single task, placing parts into two fixtures, ahead of a pilot in 2027. Several outlets covered it. BMW began piloting the same supplier's AEON humanoid at Leipzig earlier this year. (<a href="https://news.google.com/rss/articles/CBMitgFBVV95cUxOc1B0d2F4NTFrOHpBV2todVFBVVdfY1dpaWtDQWNTLVJRN0ZGM2lFRk9FS05rUjBnaERoeWdvbFVOOVViVFJPWFNDOUFzaHZ2Q3h5RHVpdnluSE43QVJEaGVYQ24tNmVpUDBGNW5kZFNrQzU5Y0ZZQ1d3dzlxLTlzMmV4aS1GZ09oMXhXU0JtbWhwOW5hd0JzcTNveVE3T2F3THUzTEZ2UTFXdlJSSXc1NjVVamVwQQ?oc=5">source</a>; <a href="https://www.bmwblog.com/2026/03/03/bmw-hexagon-aeon-humanoid-robot-leipzig-pilot/">BMW pilot</a>)</p>
+<p><span class="k">Why it matters.</span> Two premium carmakers now use the same humanoid supplier, on narrow and measurable tasks.</p>
+<p><span class="k">Our read.</span> With a shared supplier, the learning will not stay proprietary. The edge goes to whoever turns one task into ten fastest on the line.</p>
+<p><span class="k">What to watch.</span> The Ghent pilot in 2027.</p>
+<h3>2. Car and chip makers become robot makers</h3>
+<p><span class="k">What happened.</span> XPeng plans to start mass production of its IRON humanoid in January 2027 (<a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxOalBtbW9RaGNVN280b1RrbGg4N1Rzc3BqcGt0WnZlSGx2UWR4QUNTUnRkazdiUWR0LTM5emFsaElWTlZCaGpLaG9MU0xtbnE0Y3dWVGFvUmZkdmN2U1k1QTVvcFVmdjNsYzJNQXhNTmljUkNQR2pvTnZQbG5WOU1hM0w4V1NRRlhuU0FwUm12dUZ5a0dVLWJBSlZaZkZDbDU2VElGZXNDR3dVX1M2aVg1cGhEOGFaSjVWd1ROSXlR?oc=5">source</a>). Samsung Electronics is preparing to show its first humanoid robot at CES in January (<a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxPLUJwYm81by1zNHIzak9HcVdjQ2cxLUloZXRPd1NmZFZvTXcySHhhbmpzaUYtdFlmelo2Q2JMWDNUajNudTNmcC0tZnM3d1FzemJacU9EdjRhTzRVVnEzVUlXeXZTZDhfdTZkUkx0Yk14a1ROcXpneFpfY3VOZW13em9YU3JKejYxallOTDVqeFhfVFIxWWNDM08tYUVnbzdyMUZHaTJ0UVhlNGFGLXowcnZZTVY?oc=5">source</a>).</p>
+<p><span class="k">Why it matters.</span> Both companies own factories that can be their first customer.</p>
+<p><span class="k">Our read.</span> The builders with captive plants will set the pace, because they can test at volume before they sell. Pure-play robot firms will need a carmaker partner.</p>
+<p><span class="k">What to watch.</span> CES in January 2027 and the first IRON deliveries.</p>
+<h3>3. 80% of a truck's crash work done in software</h3>
+<p><span class="k">What happened.</span> General Motors ran about 92,000 virtual crash tests for the 2027 Chevrolet Silverado 1500. About 80% of passive safety engineering was virtual, generating nearly 2 petabytes of data. Physical tests, including a 40 mph frontal overlap test, confirmed the models. (<a href="https://www.automotive-fleet.com/news/gm-conducts-92000-virtual-crash-tests-for-2027-chevrolet-silverado-1500">source</a>)</p>
+<p><span class="k">Why it matters.</span> Each physical prototype avoided saves weeks and cost in the programme.</p>
+<p><span class="k">Our read.</span> Virtual validation is cutting development time faster than robots are cutting assembly cost. It gets less attention because it is less visible.</p>
+<p><span class="k">What to watch.</span> Whether others publish similar virtual shares for 2027 launches.</p>
+<h3>4. The Pentagon asks Detroit to build drones</h3>
+<p><span class="k">What happened.</span> The US Department of War is in talks with General Motors, Ford, Magna and other suppliers about producing drone motors, actuators, sensors and lidar, as reported by the Wall Street Journal. Officials put the US military drone market at $20 billion to $30 billion a year. In September GM made missile housing parts in weeks. (<a href="https://oilprice.com/Energy/Energy-General/The-Pentagon-Wants-Detroit-to-Build-Americas-Next-Drone-Army.html">source</a>)</p>
+<p><span class="k">Why it matters.</span> Defence volume would fill idle auto capacity and supplier lines.</p>
+<p><span class="k">Our read.</span> Defence is becoming a utilisation lever for car plants, and it changes which sites are worth keeping open.</p>
+<p><span class="k">What to watch.</span> The first signed drone component contract.</p>
+<h2>Below the radar</h2>
+<p><span class="k">Labour cost returns to the table.</span> Volkswagen is seeking a pay freeze as talks with the IG Metall union begin. The outcome sets the cost base that other European plants are measured against. (<a href="https://news.google.com/rss/articles/CBMigAFBVV95cUxOWFZWSVB6MlpoRC1hY2NhUkpMTnUxVnk0cHNHUll6X1VXU2Rfb2EtNldLTXdyLTU4b0NZUXRJZGFWTUVEYXdqUnY3d2djZENrVENTdnNwd2VQT3ZtWVZIVm02OEFTeVhxVWtqVTNoUXpEVTRXWlJkeGxVS1hGRGwyWg?oc=5">source</a>)</p>
+<h2>The thread</h2>
+<p>The week was about who does the work and where. Robots took named tasks, software took crash testing, defence offered volume, and wage talks reset the human benchmark.</p>
+<p class="note">Sources are linked on every story. Facts are as reported by the linked outlets in the week; our read is opinion. The River is written by Chris Guerin at FutureBridge.</p></section>
+<section class="panel" id="c12"><h2>Charging and energy infrastructure</h2><p class="note">99 stories collected this week</p>
+<h2>The week in one line</h2>
+<p class="lead">Truck charging became a business with paying customers, built by operators that share their sites.</p>
+<h2>Top stories</h2>
+<h3>1. Twelve truck charging sites for French freight routes</h3>
+<p><span class="k">What happened.</span> ABB E-mobility and French operator Oreve are adding 12 sites with about 100 charge points along France's freight routes, on top of six built so far. Each A400 charger shares 400 kilowatts between two points. Future sites use modular cabinets that can scale to a 1.2 megawatt hub with up to 24 dispensers, supporting both the combined charging and megawatt charging standards. (<a href="https://chargedevs.com/newswire/abb-e-mobility-and-oreve-open-high-power-electric-truck-charging-sites-in-france/">source</a>)</p>
+<p><span class="k">Why it matters.</span> Modular power lets an operator build to today's traffic and grid connection, and add power later without rebuilding.</p>
+<p><span class="k">Our read.</span> Megawatt charging will arrive as an upgrade to sites built now, not as a separate network. Operators that build modular today keep their sites.</p>
+<p><span class="k">What to watch.</span> The first megawatt upgrades on Oreve sites.</p>
+<h3>2. A haulier earns revenue from its own chargers</h3>
+<p><span class="k">What happened.</span> Welch's Transport opened a six-bay megawatt-scale truck charging hub at its Cambridge base, with a second six-bay 1 megawatt hub at Bedford soon to be energised. It earns revenue by sharing the chargers with other operators. By January 12% of its trucks will be electric. The wider UK eFREIGHT 2030 consortium is deploying 88 electric trucks and 36 sites. (<a href="https://chargedevs.com/newswire/british-trucking-firm-earns-revenue-from-its-megawatt-scale-ehgv-charging-hub/">source</a>)</p>
+<p><span class="k">Why it matters.</span> Shared depots turn a fleet's cost into income and fill coverage gaps without a public network.</p>
+<p><span class="k">Our read.</span> Depot sharing is the cheapest way to cover regional freight. Public networks will compete on corridors, not on regional routes.</p>
+<p><span class="k">What to watch.</span> The Bedford hub going live.</p>
+<h3>3. Megawatt charging opens at Long Beach</h3>
+<p><span class="k">What happened.</span> Forum Mobility added two megawatt charging standard chargers at its Port of Long Beach depot. It has 25 carriers with contracted capacity and reservations for more than 330 Tesla Semis. Its chief executive says it can "fuel with electrons 40% cheaper than diesel", with 30 megawatts of such chargers coming. (<a href="https://chargedevs.com/newswire/forum-mobility-adds-mcs-chargers-at-its-port-of-long-beach-electric-truck-charging-depot/">source</a>)</p>
+<p><span class="k">Why it matters.</span> Ports are the densest, most predictable truck duty cycle in the US.</p>
+<p><span class="k">Our read.</span> Port drayage is where electric trucking first pays without subsidy. Charging plus leasing, sold together, is the model that wins there.</p>
+<p><span class="k">What to watch.</span> The four new California depots coming online.</p>
+<h3>4. IONNA opens its network to Tesla drivers</h3>
+<p><span class="k">What happened.</span> IONNA enabled Plug &amp; Charge for Tesla drivers across its network and opened its largest site, 22 bays at 400 kilowatts in Westminster, California. (<a href="https://news.google.com/rss/articles/CBMixgFBVV95cUxOc21RX0FFQVp1dEVnYmNHQ3ptMmVpS3BUU3JpUzRvOEVacjJOckFZWndra1VyY19CR2FBbXFLbVJUakg3QXJOenU3ZDVBMFhUMGM3UnlBbndqRWE3TVBCLXZUcVR4MThieXhuYnNFY2QwSEllRndONHFBTkN3cUlnYXdkNlJQTkNMS19BT1g1ejNIT3pyQnNnbE1INW4yV25WSXpXOTBXTDg4ME9zZDY1clFkc0R4clFoYUExZ2QtSDlqZnh0aGc?oc=5">source</a>)</p>
+<p><span class="k">Why it matters.</span> Utilisation decides the economics of a fast-charging site.</p>
+<p><span class="k">Our read.</span> A network owned by carmakers is choosing open access over brand exclusivity. Charging is becoming a utility, not a reason to buy a car.</p>
+<p><span class="k">What to watch.</span> Support for more vehicle brands, starting in December.</p>
+<h2>Below the radar</h2>
+<p><span class="k">Vehicle-to-home gets cheaper.</span> Ford says its Fathom pickup will export more than 10 kilowatts of AC power to a home, with a backup package costing up to about 60% less than its current one. One large US utility still counts enrolments in its vehicle-to-everything programme "in the hundreds". (<a href="https://www.utilitydive.com/news/what-is-holding-back-bidirectional-ev-charging-as-a-grid-resource/875766/">source</a>)</p>
+<p><span class="k">Charging that drives to the machine.</span> Dimaag delivered a 20 tonne electric excavator to Komatsu with a self-propelled charger that draws 30 to 100 kilowatts overnight and delivers megawatt power during the day. (<a href="https://chargedevs.com/newswire/dimaags-mobile-megawatt-charging-system-enables-full-workday-operation-of-komatsus-20-ton-class-electric-excavator/">source</a>)</p>
+<h2>The thread</h2>
+<p>From French motorways to a Cambridge yard and a California port, truck charging found paying users this week. The winners shared their sites and built to scale later.</p>
+<p class="note">Sources are linked on every story. Facts are as reported by the linked outlets in the week; our read is opinion. The River is written by Chris Guerin at FutureBridge.</p></section>
+<section class="panel" id="c13"><h2>Business model, fleet and ownership economics</h2><p class="note">68 stories collected this week</p>
+<h2>The week in one line</h2>
+<p class="lead">High fuel prices did what subsidies could not for the hardest-working drivers: ride-hail drivers moved to electric cars in record numbers.</p>
+<h2>Top stories</h2>
+<h3>1. Ride-hail drivers switch to electric as fuel stays above $4</h3>
+<p><span class="k">What happened.</span> Uber drivers in the United States set monthly records for electric miles every month from April to September 2026, with US petrol above $4 a gallon since the end of March. As of September, 1 in 10 US miles and 1 in 5 European miles on the platform were electric, over 50% in Amsterdam and over 40% in London. Uber now has 434,000 electric drivers. Its driver survey found charging access has replaced vehicle cost as the main obstacle. The company says it will still miss its 2030 targets. (<a href="https://www.canarymedia.com/articles/electric-vehicles/uber-drivers-flocking-to-evs">source</a>)</p>
+<p><span class="k">Why it matters.</span> Ride-hail drivers run the highest mileage of any private owners, so they feel the cost per mile first and act on it fastest.</p>
+<p><span class="k">Our read.</span> This is the cleanest evidence yet that running cost, not purchase price, decides high-mileage buyers. The bottleneck has moved to charging, which favours depot and hub models over more vehicle incentives.</p>
+<p><span class="k">What to watch.</span> Whether the trend holds if fuel prices fall, and the next Uber electrification report.</p>
+<h3>2. A Dutch court stops BYD's Ti7 in the EU</h3>
+<p><span class="k">What happened.</span> The District Court of The Hague granted a preliminary injunction barring the import, sale and storage of the BYD Ti7 in the EU over design rights in the Land Rover Defender, effective 27 November. The UK is not covered, and BYD plans UK deliveries from January 2027. BYD says it will appeal. (<a href="https://www.just-auto.com/newsletters/dutch-court-blocks-byd-ti7-sales">source</a>)</p>
+<p><span class="k">Why it matters.</span> Design rights can stop a model at the border faster than trade measures, and with no volume cap to negotiate.</p>
+<p><span class="k">Our read.</span> Expect incumbents to test design and patent claims more often against fast-moving new entrants. A single injunction can wipe out a launch plan in Europe while the UK stays open.</p>
+<p><span class="k">What to watch.</span> The appeal, and the full case on the merits, which must start within six months.</p>
+<h3>3. Chinese brands more than double their European registrations</h3>
+<p><span class="k">What happened.</span> Industry body data for October in the EU, UK and EFTA showed BYD at 38,755 registrations, up 118.9%, with share rising from 1.6% to 3.4%. The Chery group, including Jaecoo, Jetour and Omoda, reached 34,499, up 150.8%, with 3.1% share. Leapmotor rose 246.4% to 14,056. The total market grew 3.4% to 1,128,252. (<a href="https://www.am-online.com/news/chery-and-byd-more-than-double-european-car-registrations">source</a>)</p>
+<p><span class="k">Why it matters.</span> Two Chinese groups now hold more than 6% of a flat European market between them, taking volume from incumbents rather than growing the market.</p>
+<p><span class="k">Our read.</span> Some outlets say Chery now outsells BYD in Europe; the October figures show BYD still ahead. The contest that matters is between both of them and the established mid-market brands, and dealers are switching sides.</p>
+<p><span class="k">What to watch.</span> November registrations, and the first quarter under the EU hybrid import quota.</p>
+<h2>Below the radar</h2>
+<p><span class="k">Fleets pay more for the same fuel.</span> Fuel card data from WEX showed average fuel prices in its customer transactions up about 43% in the third quarter of 2026 on a year earlier, while gallons bought were almost unchanged. Some fleets are now questioning whether every employee needs a company vehicle. (<a href="https://www.automotive-fleet.com/videos/company-vehicle-or-reimbursement-plus-fleet-news-af-news-recap">source</a>)</p>
+<h2>The thread</h2>
+<p>The week came down to running cost and market access. Fuel prices are pushing the heaviest users into electric cars, while courts and quotas decide which new entrants can reach European buyers. Ownership economics now depends on the pump and the courtroom as much as the showroom.</p>
+<p class="note">Sources are linked on every story. Facts are as reported by the linked outlets in the week; our read is opinion. The River is written by Chris Guerin at FutureBridge.</p></section>
+<section class="panel" id="c22"><h2>Vehicle materials (structural, functional, bio-based)</h2><p class="note">12 stories collected this week</p>
+<h2>The week in one line</h2>
+<p class="lead">Natural and recycled fibres are moving from pilot to plant, and European supply is the reason given.</p>
+<h2>Top stories</h2>
+<h3>1. Bcomp builds a flax roving plant in Romania for car demand</h3>
+<p><span class="k">What happened.</span> Bcomp, based in Switzerland, is opening a plant in Timisoara, Romania, to make roving, the yarn it weaves into its flax fabrics. The site is due to be running by mid-2027, is backed by the European Investment Bank, and will use European flax. Bcomp says demand from carmakers for interior and exterior parts is driving it. The automotive industry is about 13% of Romanian GDP and 33% of its exports. (<a href="https://www.compositesworld.com/news/bcomp-to-open-european-flax-fiber-composite-production-facility-in-2027">source</a>)</p>
+<p><span class="k">Why it matters.</span> Natural-fibre parts have been held back by supply at serial volumes. Making the yarn in-house near the car plants addresses both quality and supply risk.</p>
+<p><span class="k">Our read.</span> This is a sign that natural-fibre composites are leaving the concept-car stage. Placing the plant inside the European supplier base suggests carmakers want regional, low-carbon supply, not just a lower carbon figure.</p>
+<p><span class="k">What to watch.</span> Commissioning in 2027, and the first serial programmes it supplies.</p>
+<h3>2. Renault puts a brand on its recycled materials</h3>
+<p><span class="k">What happened.</span> Renault is extending its Renative brand to cover materials across the vehicle, to make circular materials visible to consumers. The Scenic E-Tech is first: the seat textile is 98% recycled, the dashboard structure 80% recycled polypropylene, and the headliner 99.5% recycled plastic bottles. (<a href="https://www.automotiveinteriorsworld.com/news/materials/renault-puts-its-renative-circular-materials-strategy-in-the-spotlight.html">source</a>)</p>
+<p><span class="k">Why it matters.</span> Recycled content is turning into a regulatory target in Europe. Branding it lets a carmaker earn credit with buyers for work it must do anyway.</p>
+<p><span class="k">Our read.</span> High recycled shares are easiest in textiles and hidden structures. The harder test is visible and safety-relevant parts, and a brand creates pressure to keep raising the numbers.</p>
+<p><span class="k">What to watch.</span> Which models get Renative next, and whether rivals answer with their own labels.</p>
+<h3>3. Recycled carbon fibre gets a production-ready form</h3>
+<p><span class="k">What happened.</span> James Cropper won the Aerospace Technology Institute Innovation Award 2026 for Unimat, an aligned nonwoven that turns recycled and waste carbon fibre into reinforcement for prepreg, resin transfer moulding and compression moulding. It is made in Cumbria at widths up to 1.2 metres. More than 30% of carbon fibre produced is estimated to become waste. (<a href="https://www.compositesworld.com/news/james-croppers-unimat-aligned-nonwovens-win-ati-innovation-award">source</a>)</p>
+<p><span class="k">Why it matters.</span> Recovered carbon fibre is plentiful but short and messy. Aligning it gives a consistent material that fits existing processes.</p>
+<p><span class="k">Our read.</span> The award is aerospace, but the bigger market for recycled carbon at this cost is likely to be vehicles, where consistency matters more than peak strength.</p>
+<p><span class="k">What to watch.</span> First automotive qualifications of aligned recycled carbon.</p>
+<h3>4. A thinner composite sleeve for faster electric motors</h3>
+<p><span class="k">What happened.</span> Adanac Technologies, of Southampton, says it has validated 1,400 megapascals of retained pre-load in composite rotor overwraps wound directly on the rotor. It says the sleeve can be about 40% thinner than standard direct-wound overwraps and up to 75% thinner than Inconel, depending on design. Initial production programmes are under way. (<a href="https://www.compositesworld.com/news/adanac-composite-sleeve-cuts-thickness-boosts-power-versus-inconel-for-electric-motors">source</a>)</p>
+<p><span class="k">Why it matters.</span> A thinner sleeve narrows the air gap in a high-speed motor, which raises power density and can cut magnet use.</p>
+<p><span class="k">Our read.</span> Rotor containment is a quiet place where materials decide motor performance. The figures are company claims, but if they hold, composite sleeves will compete with metal in high-speed vehicle motors too.</p>
+<p><span class="k">What to watch.</span> Any automotive motor programme adopting the direct-wound sleeve.</p>
+<h2>Below the radar</h2>
+<p><span class="k">Recyclable thermoset blades in service.</span> Blades made with a recyclable thermoset resin from Swancor have been installed at a Goldwind wind project in Xinjiang, built by Sinoma Wind Power for rotors over 220 metres. The resin is designed so the matrix can be broken down and recovered. (<a href="https://www.compositesworld.com/news/recyclable-wind-turbine-blades-reach-batch-installation-in-china">source</a>)</p>
+<h2>The thread</h2>
+<p>The week was about turning sustainable materials into supply chains. Flax is getting a European plant, recycled carbon a consistent format, recycled plastics a consumer brand, and recyclable thermosets a field test. The constraint is shifting from whether the materials work to whether they can be made at volume close to the factories that use them.</p>
+<p class="note">Sources are linked on every story. Facts are as reported by the linked outlets in the week; our read is opinion. The River is written by Chris Guerin at FutureBridge.</p></section><div class="actions"><a href="archive.html">Earlier weeks</a><a href="index.html" download="the-river-mobility-2026-11-30.html">Download this week</a></div></main><div class="foot"><div class="wrap">The River is written by Chris Guerin at FutureBridge. Sources are linked on every story. Facts are as reported by the linked outlets; our read is opinion. <a href="../../">FutureBridge home</a></div></div><script>(function(){var d=document.documentElement;d.className+=' js';var t=[].slice.call(document.querySelectorAll('.tabs a')),p=[].slice.call(document.querySelectorAll('.panel'));if(!p.length)return;function show(id,scroll){var ok=p.some(function(x){return x.id===id});if(!ok)id=p[0].id;p.forEach(function(x){x.classList.toggle('on',x.id===id)});t.forEach(function(a){var s=a.getAttribute('href')==='#'+id;a.setAttribute('aria-selected',s?'true':'false');if(s&&a.scrollIntoView)a.scrollIntoView({block:'nearest',inline:'center'})});if(scroll)window.scrollTo(0,document.querySelector('.tabs')?document.querySelector('.tabs').offsetTop:0)}t.forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();var id=a.getAttribute('href').slice(1);history.replaceState(null,'','#'+id);show(id,true)})});show(location.hash.slice(1),false);window.addEventListener('hashchange',function(){show(location.hash.slice(1),true)})})();</script></body></html>
