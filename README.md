@@ -44,3 +44,12 @@ The hook is a backstop, not a substitute for reading what you are committing.
 | `FutureBridge_Method_Credibility.html` | The method |
 | `uk-energy-sovereign-case.html` | Energy sovereignty |
 | `mobility-infographic.html` | Who gets the money? |
+
+## Newsletters (The River)
+
+`newsletters/<sector>/` (energy, mobility, packaging) is written by `ops/publish-newsletters.mjs` in the private
+workfiles- repo, nightly, from approved editions only. `newsletters/<sector>/index.html` is always a full copy of the
+newest week (the fixed link used on LinkedIn); `newsletters/<sector>/<monday>/` holds each week and `archive.html`
+lists them. Do not hand-edit these files: the next run overwrites them. Cards in `newsletters/og/` are drawn by
+`ops/newsletter-og.py`. Chris's headshot goes at `assets/chris-guerin-headshot.jpg`; pages fall back to initials until
+it exists.
